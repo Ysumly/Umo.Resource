@@ -1,0 +1,12 @@
+{
+    "name": "Umo.resource.Runtime",
+    "rootNamespace": "Umo.resource",
+    "references": [
+        "Umo.Core.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true
+}

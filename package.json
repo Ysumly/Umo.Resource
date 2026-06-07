@@ -1,0 +1,11 @@
+{
+    "name": "com.umo.resource",
+    "version": "0.3.0",
+    "displayName": "Umo Resource Manager",
+    "description": "资源管理器 — 同步/异步加载、引用计数缓存、自动释放。基于 com.umo.core 构建。",
+    "unity": "6000.0",
+    "keywords": ["resource", "loading", "cache", "addressable"],
+    "dependencies": {
+        "com.umo.core": "0.3.0"
+    }
+}
